@@ -6,8 +6,14 @@ Software engineer with 1+ years of experience at Kotak Mahindra Bank and Kapture
 
 ### Kotak Mahindra Bank (Jul 2025 - Present)
 **Software Developer Engineer 1 | Hyderabad, India**
-- Engineered session-sharing API enabling seamless authentication between Kotak's mobile app and web view
-- Worked on Credit Card and Forex Card
+- Led end-to-end redesign and development of 15+ high-performance user-facing financial screens, improving navigaRon
+flow, UI consistency, and reliability across core banking journeys used by thousands of acRve users.
+- Designed and developed scalable, reusable UI components for the organizaRon’s design system (page headers, card
+modules, secure card detail views), acceleraRng feature delivery and ensuring cross-team UX standardizaRon.
+- Implemented comprehensive analyRcs instrumentaRon across criRcal user journeys (click, render, impression events)
+with strict PII-compliant data handling, enabling data-driven product decisions.
+- Strengthened producRon stability by resolving 25+ live issues and managing 40+ on-call incidents, addressing API
+failures, navigaRon breakdowns, performance bomlenecks, and device-specific defects.
 
 ### Kapture CX (Jan 2025 - Jul 2025)
 **Software Developer Trainee | Bangalore, India**
